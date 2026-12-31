@@ -327,7 +327,7 @@ public class Deploy extends Service {
 					String name = name(entry.getName());
 					classes.add(new Small(name, data));
 					rom += data.length;
-				} else if (!entry.isDirectory()) {
+				} else if (!entry.isDirectory() && !entry.getName().contains("..")) {
 					Big.write(host, "/" + entry.getName(), entry, in);
 
 					if(!files.containsKey("/" + entry.getName()))
