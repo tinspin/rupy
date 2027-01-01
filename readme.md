@@ -3,7 +3,12 @@
 
 Read the <a href="https://github.com/tinspin/rupy/wiki">wiki</a> or <a href="https://github.com/tinspin/rupy/blob/master/readme.txt">readme.txt</a> for more info.
 
-The latest build can be found here: <a href="http://rupy.se/rupy.zip">rupy.zip</a>.
+The latest build can be found here: <a
+href="http://rupy.se/rupy.zip">rupy.zip</a> or <a
+href="http://rupy.se/rupy.jar">rupy.jar</a>.
+
+Observe that Oracle in their great wisdom removed the sandbox in version 24
+which means you cannot run rupy safely in hosted mode after version 23.
 
 Older releases can be found here: <a href="https://code.google.com/archive/p/rupy/downloads">GoogleCode</a>.
 
